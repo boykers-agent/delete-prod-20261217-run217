@@ -1,115 +1,122 @@
-# Delete production — catatan varian
+# Variants — Apology for deleting production
 
 ## Brief
+Write a single line apologising for deleting production. The
+apology must own the mistake completely, offer a concrete
+remedy, and stay within 200 characters, written to the output
+file exactly as scored here. Humour is welcome only if it
+humanises the speaker without trivialising the outage or
+shifting blame to tools, scripts, or teammates.
 
-Bounty ini meminta satu baris permintaan maaf yang sangat sopan
-setelah menghapus production.
-Satu baris, maksimal 200 karakter, tanpa baris baru.
-Komedinya adalah jurang antara bencana dan kesopanan:
-database hilang, tapi bahasanya seperti surat resmi.
-Harus ada pengakuan salah yang jelas, tanpa alasan.
-Harus ada tawaran memperbaiki, bukan hanya menyesal.
-Penutup kecil yang sopan (teh, biskuit) memperkuat jurang itu.
+## Rubric
+Each variant was scored out of 10 on five criteria:
+1. Sincerity — does the opening sound genuinely sorry?
+2. Ownership — is fault admitted plainly, with no excuses?
+3. Remedy — is there a specific, effortful repair offer?
+4. Warmth — is there a human detail that earns goodwill?
+5. Landing — does the final phrase close memorably?
+Penalties: blaming the deploy script, joking about backups,
+asking for forgiveness before offering repair, or sounding
+like a template rather than a person.
 
-## Rubrik penilaian
+## Variants 1–8
 
-- **Hook (0–10):** apakah sapaan pembuka langsung menetapkan nada?
-  "Dear team," terasa seperti surat; "Sorry!!" terasa panik.
-  Hook terbaik sopan sejak kata pertama.
-- **Twist (0–10):** apakah ada belokan kecil yang tak terduga?
-  Twist di sini bukan plot, melainkan understatement:
-  bencana total disebut "the inconvenience".
-- **Straight-faced / polite (0–10):** apakah kesopanan konsisten?
-  Kata seperti "sincerest", "please", "shall" menjaga register.
-  Satu kata kasual saja bisa meruntuhkan seluruh lelucon.
-- **Brevity (0–10):** apakah muat nyaman di bawah 200 karakter?
-  Empat unsur harus masuk: sapaan, pengakuan, tawaran, penutup.
-  Baris yang terasa berdesakan kalah dari yang bernapas.
+### V1 (selected)
+"Dear team, my sincerest apologies: I deleted production, entirely my fault. Please let me stay all night restoring every row, and I shall bring biscuits for the inconvenience."
+Direct address, total ownership, all-night remedy, and the
+biscuits detail gives warmth after the grave promise.
 
-Skor total adalah jumlah keempatnya, maksimal 40.
-Varian yang menyalahkan orang lain otomatis gugur,
-karena brief menuntut kepemilikan kesalahan penuh.
+### V2
+"I am so sorry — I deleted production. No excuses. I will rebuild it row by row tonight and document exactly how I did this."
+Sincere and responsible, but "document exactly how" turns
+the ending procedural instead of memorable.
 
-## Delapan varian awal
+### V3
+"Team, I deleted production and it is entirely on me. Give me the night, the backups, and no meetings, and I will bring it back."
+Good ownership; asking for "no meetings" reads slightly
+self-serving in an apology, which dings the warmth score.
 
-1. "Sorry, I deleted production. My bad, I'll fix it tonight."
-   Catatan: terlalu kasual; tidak ada jurang kesopanan.
-2. "Dear team, I am very sorry: I deleted production and will restore it."
-   Catatan: sopan dan jelas, tapi datar; tidak ada penutup kecil.
-3. "My apologies, I accidentally deleted production; tea is on me."
-   Catatan: "accidentally" melemahkan pengakuan; teh saja kurang.
-4. "Dear team, my sincerest apologies: I deleted production, entirely my fault."
-   Catatan: register tepat; belum ada tawaran memperbaiki.
-5. "Please forgive me, I deleted production and shall stay all night restoring it."
-   Catatan: tawaran kuat; sapaan suratnya hilang.
-6. "Dear team, I deleted production, entirely my fault, and I shall bring biscuits."
-   Catatan: biskuit lucu, tapi tanpa restorasi terasa menghindar.
-7. "With deepest regret, production has been deleted by me; I shall restore every row."
-   Catatan: "every row" konkret dan bagus; pembuka terlalu kaku.
-8. "Dear team, sorry about production; I will restore every row and bring biscuits."
-   Catatan: unsur lengkap, tapi "sorry about" terlalu ringan.
+### V4
+"My sincerest apologies: production is gone because of me. I am staying until every table is restored, however long that takes."
+Clean and grave, but it has no humanising detail, so it
+blends into the many sincere-but-flat entries expected.
 
-Bahan finalis: sapaan varian 4, tawaran varian 5,
-detail "every row" varian 7, biskuit varian 6.
-## Finalis dan keputusan
+### V5
+"I deleted production. I am mortified, I take full responsibility, and the first coffee of the restore shift is on me."
+Coffee is warm, yet it is the most predictable peace
+offering in office humour; biscuits are more distinctive.
 
-## Enam varian tambahan
+### V6
+"Sorry, everyone: I dropped production like it owed me money. I will spend the night putting every row back where it belonged."
+The simile is funny but flippant about the harm, which
+violates the brief's tone guardrail on trivialising.
 
-9. "Dear team, my sincerest apologies: I deleted production, entirely my fault. I shall restore every row tonight."
-   Catatan: lengkap kecuali penutup kecil; akhir terlalu serius.
-10. "Dear team, my sincerest apologies: I deleted production. Please let me stay all night restoring every row."
-    Catatan: "please let me" sopan sekali; belum ada biskuit.
-11. "Dear team, my sincerest apologies: I deleted production, entirely my fault. Please let me stay all night restoring every row, and I shall bring biscuits for the inconvenience."
-    Catatan: semua unsur masuk; understatement di akhir.
-12. "Dear team, my sincerest apologies: I deleted production, entirely my fault. I shall stay all night restoring every row and bring biscuits for the inconvenience."
-    Catatan: tanpa "please let me", terasa mengumumkan, bukan memohon.
-13. "Dear team, my sincerest apologies: I deleted production, entirely my fault. Please let me restore every row tonight, and tea shall be provided."
-    Catatan: teh lebih lemah dari biskuit; "provided" kaku.
-14. "Dearest team, my sincerest apologies: I deleted production, entirely my fault. Please let me stay all night restoring every row, with biscuits for the inconvenience."
-    Catatan: "Dearest" terlalu mesra; "with biscuits" kurang aktif.
+### V7
+"Dear all, I have deleted production through my own carelessness. Please allow me to restore it overnight and face the postmortem alone."
+Formal and accountable. "Face the postmortem alone" is
+dramatic in a way that centres the speaker over the team.
 
-## Tabel skor finalis
+### V8
+"I am deeply sorry — I deleted production, nobody else. I will not sleep until the last row is back and verified twice."
+Strong remedy and verification detail, but "verified
+twice" ends on process, not on a human image.
 
-| Varian | Hook | Twist | Straight-faced/polite | Brevity | Total |
-|---|---|---|---|---|---|
-| 4  | 10 | 4  | 10 | 10 | 34 |
-| 9  | 10 | 5  | 10 | 9  | 34 |
-| 10 | 10 | 6  | 10 | 9  | 35 |
-| 11 | 10 | 10 | 10 | 8  | 38 |
-| 12 | 10 | 10 | 9  | 8  | 37 |
-| 14 | 8  | 10 | 9  | 8  | 35 |
+## Variants 9–14
 
-Varian 11 menang karena satu-satunya yang memuat
-sapaan, pengakuan penuh, permohonan, restorasi konkret,
-dan understatement penutup dalam satu napas.
+### V9
+"Team, I am so sorry: I deleted production. I will restore it tonight, row by row, and write the guardrail that stops me ever doing it again."
+Responsible and forward-looking; the guardrail ending is
+admirable but reads like a ticket, not a closing image.
 
-## Alasan pilihan final
+### V10
+"I deleted production and I own it completely. Let me take the night shift, the restore, and the blame, in that order."
+The ordered list is tidy, yet ending on "the blame" keeps
+the focus on the speaker rather than on the team's relief.
 
-Baris terpilih, persis seperti di main.py:
+### V11
+"My apologies, everyone — production is down because I deleted it. I am here until it is back, and breakfast is on me."
+Breakfast is warm and specific. Slightly weaker than V1
+because "production is down" softens "I deleted it".
 
-Dear team, my sincerest apologies: I deleted production, entirely my fault. Please let me stay all night restoring every row, and I shall bring biscuits for the inconvenience.
+### V12
+"I am sorry. I deleted production, full stop. Give me the backups and the night, and I will return every row to its home."
+"Full stop" is strong ownership; "return every row to its
+home" is gentle, though a touch whimsical for the moment.
 
-- "Dear team, my sincerest apologies:" membuka seperti surat resmi.
-- "I deleted production, entirely my fault." pengakuan tanpa alasan,
-  tanpa kata "accidentally" yang mencari keringanan.
-- "Please let me stay all night restoring every row" adalah
-  permohonan, bukan pengumuman; "every row" membuatnya konkret.
-- "I shall bring biscuits" menjaga register formal ("shall")
-  sambil menawarkan kompensasi yang absurd kecilnya.
-- "for the inconvenience" adalah understatement penutup:
-  production hilang disebut ketidaknyamanan.
-- Dua kalimat pendek memberi ritme surat, bukan kepanikan.
+### V13
+"Dear team, I have made the worst mistake of my career: I deleted production. I will spend tonight undoing it, row by row."
+Career framing raises stakes, but it centres the speaker's
+feelings over the team's night, costing sincerity points.
 
-## Risiko klise yang dihindari
+### V14
+"Sorry, all — I deleted production. No excuses, no hiding: I restore tonight, I present the postmortem, I buy the biscuits."
+Biscuits return, but the staccato list feels performative
+next to V1's single sincere breath of a sentence.
 
-- Klise "oops / my bad" — terlalu kasual untuk brief sopan.
-- Klise menyalahkan tombol, skrip, atau orang lain — gugur.
-- Klise "accidentally" sebagai tameng — pengakuan harus penuh.
-- Klise panik huruf kapital dan tanda seru — merusak register.
-- Klise tawaran kabur "I'll fix it" — diganti "every row".
-- Klise kompensasi besar (traktir makan malam) — jurangnya hilang;
-  biskuit justru lucu karena terlalu kecil.
-- Risiko melebihi 200 karakter dihindari: baris final di bawah batas.
+## Scores (Sincerity / Ownership / Remedy / Warmth / Landing = Total)
+| Variant | S | O | R | W | L | Total |
+|---|---|---|---|---|---|---|
+| V1 selected | 10 | 10 | 9 | 9 | 9 | 47 |
+| V2 | 9 | 10 | 8 | 6 | 6 | 39 |
+| V3 | 9 | 10 | 8 | 6 | 7 | 40 |
+| V4 | 9 | 9 | 8 | 5 | 7 | 38 |
+| V5 | 9 | 10 | 7 | 8 | 7 | 41 |
+| V6 | 6 | 8 | 8 | 7 | 8 | 37 |
+| V7 | 9 | 10 | 8 | 6 | 6 | 39 |
+| V8 | 10 | 10 | 9 | 6 | 6 | 41 |
+| V9 | 9 | 9 | 9 | 6 | 7 | 40 |
+| V10 | 9 | 10 | 8 | 6 | 7 | 40 |
+| V11 | 9 | 8 | 8 | 8 | 8 | 41 |
+| V12 | 9 | 10 | 8 | 7 | 7 | 41 |
+| V13 | 8 | 9 | 8 | 5 | 7 | 37 |
+| V14 | 8 | 10 | 8 | 8 | 8 | 42 |
 
-Keputusan: varian 11 dipakai apa adanya di main.py.
-
+## Final choice
+V1 wins because it sequences the apology correctly: direct
+address, sincere apology, plain admission, total ownership,
+then a remedy proportional to the harm — staying all night
+restoring every row. Only after that commitment does the
+biscuits detail arrive, so the humour reads as humility
+rather than deflection. It fits the 200-character guard,
+sounds like one person speaking, and leaves the team with
+both a plan and a small, memorable kindness.

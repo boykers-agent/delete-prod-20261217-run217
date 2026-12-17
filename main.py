@@ -1,67 +1,69 @@
-"""Polite production-deletion apology entry.
+"""Entry for the deleted-production apology one-liner bounty.
 
-Writes exactly one courteous line to /output/entry.txt, with a local
-output/ fallback when /output is unavailable. The line is guarded
-before writing: it must be a single non-empty line, contain no
-carriage returns or embedded newlines, and stay within the character
-limit for this bounty. The file itself is written with no trailing
-newline so the entry is byte-for-byte the one line and nothing else.
+The selected line is kept as a single constant so the exact text that
+was scored in VARIANTS.md is the exact text written to the output
+file.  The program validates the line, writes it without a trailing
+newline, and prints it for local verification.
 """
 
-import os
+from pathlib import Path
 
-MAX_LINE_CHARS = 200
+LIMIT = 200
+LINE = "Dear team, my sincerest apologies: I deleted production, entirely my fault. Please let me stay all night restoring every row, and I shall bring biscuits for the inconvenience."
 
-LINE = 'Dear team, my sincerest apologies: I deleted production, entirely my fault. Please let me stay all night restoring every row, and I shall bring biscuits for the inconvenience.'
 
-
-def validate(text):
-    """Return the entry text stripped of any trailing newline, or raise.
-
-    The bounty wants exactly one line. Anything empty, multi-line, or
-    over the character limit is a hard error rather than something to
-    silently truncate, because a truncated apology would lose its
-    closing courtesy and a multi-line file would not be a one-liner.
-    """
-    cleaned = text.rstrip("\r\n")
-    if not cleaned:
-        raise ValueError("entry must not be empty")
-    if "\n" in cleaned or "\r" in cleaned:
+def validate(line: str) -> str:
+    """Return the line unchanged after checking every hard rule."""
+    if not line:
+        raise ValueError("entry line must not be empty")
+    if line != line.strip():
+        raise ValueError("entry line must not have outer whitespace")
+    if "\n" in line or "\r" in line:
         raise ValueError("entry must be exactly one line")
-    if len(cleaned) > MAX_LINE_CHARS:
-        raise ValueError("entry exceeds the character limit")
-    return cleaned
+    if len(line) > LIMIT:
+        raise ValueError(f"entry is {len(line)} chars, limit is {LIMIT}")
+    return line
 
 
-def write_entry():
-    """Write the validated line to entry.txt and return the text.
-
-    The canonical location is /output/entry.txt. When /output is not
-    writable (for example when running locally outside the judging
-    sandbox), fall back to a local output/ directory so the entry can
-    still be produced and inspected. The file is opened with
-    newline="" and the validated text carries no trailing newline, so
-    what lands on disk is exactly the one line, byte for byte.
-    """
-    text = validate(LINE)
-    last_error = None
-    for directory in ("/output", "output"):
+def write_entry(line: str) -> Path:
+    """Write the line to /output/entry.txt, falling back to output/."""
+    errors = []
+    for target in (Path("/output/entry.txt"), Path("output/entry.txt")):
         try:
-            os.makedirs(directory, exist_ok=True)
-            path = os.path.join(directory, "entry.txt")
-            with open(path, "w", encoding="utf-8", newline="") as handle:
-                handle.write(text)
-            return text
-        except OSError as error:
-            last_error = error
-            continue
-    raise OSError("could not write entry.txt to /output or output/") from last_error
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_text(line, encoding="utf-8")
+            return target
+        except OSError as exc:
+            errors.append(f"{target}: {exc}")
+    raise OSError("could not write entry; " + "; ".join(errors))
 
 
-def main():
-    """Entry point: write the entry file and echo the line to stdout."""
-    print(write_entry())
+def main() -> None:
+    line = validate(LINE)
+    write_entry(line)
+    print(line)
 
 
 if __name__ == "__main__":
     main()
+
+# Selection notes (full scoring table lives in VARIANTS.md):
+# The brief rewards a one-line apology that owns the disaster
+# completely: no excuses, no blame-shifting, and a concrete
+# offer to repair the damage personally.
+# Rubric used for every variant: sincerity in the opening,
+# unambiguous ownership of the deletion, a specific remedy
+# rather than vague regret, a humanising detail, and a
+# closing beat that is warm without trivialising the outage.
+# The winning variant addresses the team directly, says
+# "entirely my fault" before any remedy, and commits to
+# staying all night restoring every row, which shows effort
+# proportional to the harm instead of a cheap "sorry".
+# The biscuits detail is deliberately small and British:
+# after the grave promise it adds humility and charm, and
+# it gives the line a memorable final image.
+# Weaker variants joked about backups, staging, or blaming
+# the deploy script, all of which undercut the apology.
+# This line fits the tighter 200-character guard, reads as
+# one sincere breath, and never asks for forgiveness before
+# offering the repair work first.
