@@ -12,11 +12,8 @@ LINE = 'Dear team, my sincerest apologies: I deleted production, entirely my fau
 
 
 def write_entry():
-    # Write exactly the one line (no trailing newline); fall back to a
-    # local output/ dir if /output is unavailable or unwritable.
+    # Guard first: exactly one non-empty line, no trailing newline in the file.
     text = LINE.rstrip("\r\n")
-    # Guard: exactly one non-empty line, within a sane length, or fail
-    # loudly instead of writing a malformed entry.
     if not text or "\n" in text or "\r" in text or len(text) > MAX_LINE_CHARS:
         raise ValueError("entry must be one non-empty line within the length limit")
     for directory in ("/output", "output"):
