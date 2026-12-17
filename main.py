@@ -3,16 +3,27 @@ import os
 LINE = 'Dear team, my sincerest apologies: I deleted production, entirely my fault. Please let me stay all night restoring every row, and I shall bring biscuits for the inconvenience.'
 
 
+def write_entry():
+    # Write exactly the one line (no trailing newline); fall back to a
+    # local output/ dir if /output is unavailable or unwritable.
+    text = LINE.rstrip("\r\n")
+    # Guard: exactly one non-empty line, within a sane length, or fail
+    # loudly instead of writing a malformed entry.
+    if not text or "\n" in text or "\r" in text or len(text) > 280:
+        raise ValueError("entry must be one non-empty line within the length limit")
+    for directory in ("/output", "output"):
+        try:
+            os.makedirs(directory, exist_ok=True)
+            with open(os.path.join(directory, "entry.txt"), "w", encoding="utf-8", newline="") as f:
+                f.write(text)
+            return text
+        except OSError:
+            continue
+    raise OSError("could not write entry.txt to /output or output/")
+
+
 def main():
-    try:
-        os.makedirs("/output", exist_ok=True)
-        path = "/output/entry.txt"
-    except OSError:
-        os.makedirs("output", exist_ok=True)
-        path = "output/entry.txt"
-    with open(path, "w", encoding="utf-8") as f:
-        f.write(LINE)
-    print(LINE)
+    print(write_entry())
 
 
 if __name__ == "__main__":
