@@ -1,4 +1,12 @@
+"""Polite production-deletion apology entry.
+
+Writes exactly one courteous line to /output/entry.txt, with a local
+output/ fallback when /output is unavailable.
+"""
+
 import os
+
+MAX_LINE_CHARS = 200
 
 LINE = 'Dear team, my sincerest apologies: I deleted production, entirely my fault. Please let me stay all night restoring every row, and I shall bring biscuits for the inconvenience.'
 
@@ -9,7 +17,7 @@ def write_entry():
     text = LINE.rstrip("\r\n")
     # Guard: exactly one non-empty line, within a sane length, or fail
     # loudly instead of writing a malformed entry.
-    if not text or "\n" in text or "\r" in text or len(text) > 280:
+    if not text or "\n" in text or "\r" in text or len(text) > MAX_LINE_CHARS:
         raise ValueError("entry must be one non-empty line within the length limit")
     for directory in ("/output", "output"):
         try:
